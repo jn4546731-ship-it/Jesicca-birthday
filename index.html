@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy Birthday, Jesicca ✨ · From TJ</title>
+  <meta name="description" content="A private birthday gift crafted with all my love for Jesicca on December 31st — open your gift box, make a wish, read my letter, and relive our favorite memories. Love, TJ." />
+  <meta name="theme-color" content="#120615" />
+
+  <!-- Open Graph / WhatsApp / iMessage Rich Link Preview -->
+  <!-- Note: After deploying to a live HTTPS URL (e.g. Netlify Drop / GitHub Pages / Vercel),
+       update og:url and og:image with your full https:// link so WhatsApp displays the framed birthday photo card. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="For Jesicca · From TJ" />
+  <meta property="og:title" content="Happy Birthday, Jesicca ✨ | 31 December" />
+  <meta property="og:description" content="Open your special birthday gift box — made with all my heart by your boyfriend, TJ. 💗🌸" />
+  <meta property="og:image" content="assets/og-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Happy Birthday Jesicca — December 31, crafted with love by TJ" />
+
+  <!-- Twitter / X / Telegram Preview -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Happy Birthday, Jesicca ✨ | 31 December" />
+  <meta name="twitter:description" content="A private birthday experience with love hearts, flowers, a wish, and our memories — from TJ." />
+  <meta name="twitter:image" content="assets/og-preview.jpg" />
+
+  <!-- Inline Rose-Gold Heart Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fbe8ca'/%3E%3Cstop offset='100%25' stop-color='%23cf5678'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23120615'/%3E%3Cpath d='M32 50S12 37.6 12 23.4C12 16.6 17.3 12 23.2 12c3.8 0 6.8 2 8.8 5 2-3 5-5 8.8-5C46.7 12 52 16.6 52 23.4 52 37.6 32 50 32 50z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <!-- Editorial Luxury Google Fonts (graceful serif/sans fallbacks offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+
+  <!-- Ambient Aurora Orbs -->
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+
+  <!-- High-DPI Background Stardust / Bokeh / Petals Canvas -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- High-DPI Celebration FX Canvas (Flowers, Hearts, Confetti, Fireworks) -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Reusable SVG Symbols (Botanical Corner Flourish) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="floral-corner" viewBox="0 0 120 120">
+        <path d="M8 106 C10 68, 28 32, 72 16 C86 11, 98 10, 110 10" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.72" />
+        <path d="M18 112 C22 78, 38 48, 76 30" fill="none" stroke="currentColor" stroke-width="0.9" opacity="0.45" />
+        <path d="M36 46 C28 34, 30 22, 42 20 C48 28, 44 40, 36 46Z" fill="currentColor" opacity="0.28" />
+        <path d="M62 24 C56 12, 62 4, 72 8 C74 16, 70 22, 62 24Z" fill="currentColor" opacity="0.24" />
+        <path d="M22 70 C10 66, 6 56, 16 52 C24 56, 26 64, 22 70Z" fill="currentColor" opacity="0.24" />
+        <circle cx="48" cy="34" r="3" fill="currentColor" opacity="0.65" />
+        <circle cx="28" cy="54" r="2.2" fill="currentColor" opacity="0.55" />
+        <circle cx="88" cy="18" r="2" fill="currentColor" opacity="0.5" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ======================================================================
+       1. CLASSY LOGIN PAGE & 3D LUXURY GIFT BOX
+       ====================================================================== -->
+  <section id="gate" class="gate-overlay" aria-label="Private birthday login and gift box">
+    <div class="gate-card glass-panel glass-sheen" id="gateCard">
+      <div class="gate-monogram">
+        <span>T</span>
+        <span class="heart-mark" aria-hidden="true">♥</span>
+        <span>J</span>
+        <span>·</span>
+        <span>31 DEC</span>
+      </div>
+
+      <h1 class="gate-title">
+        For <em class="gold-shimmer">Jesicca</em>
+      </h1>
+
+      <p class="gate-subtitle">
+        A private birthday keepsake crafted exclusively for you. Unlock below, then open your gift box.
+      </p>
+
+      <!-- Live Countdown / Birthday Status -->
+      <div class="countdown-bar" id="countdownBar" aria-live="polite">
+        <span>Loading magic…</span>
+      </div>
+
+      <!-- 3D Velvet & Gold-Foil Gift Box -->
+      <div class="gift-stage" id="giftStage" role="button" tabindex="0" aria-label="Open your birthday gift box">
+        <div class="gift-aura" aria-hidden="true"></div>
+        <div class="gift-beam" aria-hidden="true"></div>
+        <div class="gift-box">
+          <div class="gift-inside-glow" aria-hidden="true"></div>
+          <div class="gift-lid">
+            <div class="gift-bow">
+              <div class="bow-loop left"></div>
+              <div class="bow-loop right"></div>
+              <div class="bow-knot"></div>
+            </div>
+          </div>
+          <div class="gift-base"></div>
+          <div class="gift-tag">For Jesicca</div>
+        </div>
+        <div class="gift-floor-shadow" aria-hidden="true"></div>
+      </div>
+
+      <div class="tap-prompt" id="tapPrompt">
+        <span aria-hidden="true">✦</span>
+        <span id="tapPromptText">Enter your name or tap the gift box</span>
+        <span aria-hidden="true">✦</span>
+      </div>
+
+      <!-- Classy Private Login Form -->
+      <form class="login-form" id="loginForm" autocomplete="off" novalidate>
+        <div class="login-field">
+          <input
+            type="text"
+            id="guestInput"
+            class="login-input"
+            placeholder="Your name (or secret key: TJ)"
+            aria-label="Enter your name to unlock your gift"
+          />
+        </div>
+        <button type="submit" class="btn-luxe" id="unlockBtn">
+          <span id="unlockBtnText">Unlock &amp; Open My Gift</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <p class="login-hint" id="loginHint">Made softly &amp; privately for the birthday girl · hint: Jesicca or TJ</p>
+      </form>
+
+      <p class="gate-credit">
+        Handcrafted with love by your boyfriend, <strong>TJ</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       2. HAPPY BIRTHDAY CELEBRATION POP-UP (Love Hearts & Flowers Burst)
+       ====================================================================== -->
+  <div id="celebration" class="celebration-modal" role="dialog" aria-modal="true" aria-labelledby="celebHeading">
+    <div class="celebration-card glass-panel glass-sheen">
+      <svg class="corner-floral tl" aria-hidden="true"><use href="#floral-corner" /></svg>
+      <svg class="corner-floral tr" aria-hidden="true"><use href="#floral-corner" /></svg>
+      <svg class="corner-floral bl" aria-hidden="true"><use href="#floral-corner" /></svg>
+      <svg class="corner-floral br" aria-hidden="true"><use href="#floral-corner" /></svg>
+
+      <span class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        <span>31 December · It's Your Day</span>
+      </span>
+
+      <div class="celebration-portrait-wrap">
+        <div class="celebration-portrait-inner">
+          <img src="assets/photos/memory-08.jpg" alt="TJ and Jesicca smiling together" />
+        </div>
+      </div>
+
+      <h2 id="celebHeading" class="celebration-script gold-shimmer">
+        Happy Birthday,
+      </h2>
+      <p class="celebration-name">Jesicca</p>
+
+      <p class="celebration-message">
+        While the whole world waits for midnight to celebrate the end of the year, my favorite miracle already arrived on this day — <strong>you</strong>. I built this whole little universe just for you, my love.
+      </p>
+
+      <p class="gate-credit" style="font-size:0.84rem; color: var(--champagne);">
+        All my love, forever &amp; always — <strong>Your boyfriend, TJ</strong>
+      </p>
+
+      <div class="celebration-actions">
+        <button type="button" class="btn-luxe" id="goToWishBtn">
+          <span>Make a Wish</span>
+          <span aria-hidden="true">✦</span>
+        </button>
+        <button type="button" class="btn-ghost" id="replayBurstBtn">
+          <span>Replay Hearts &amp; Flowers</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       3. FLOATING GLASS NAVIGATION DOCK
+       ====================================================================== -->
+  <nav id="glassNav" class="glass-nav" aria-label="Birthday sections navigation">
+    <span class="nav-brand">T <span style="color:var(--rose-gold)">♥</span> J</span>
+    <div class="nav-links">
+      <a href="#wish" class="nav-link">Wish</a>
+      <a href="#letter" class="nav-link">Letter</a>
+      <a href="#memories" class="nav-link">Memories</a>
+      <a href="#adore" class="nav-link">For You</a>
+    </div>
+    <button type="button" class="nav-icon-btn" id="audioToggleBtn" aria-label="Toggle birthday music box" title="Music Box">
+      <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+    <button type="button" class="nav-icon-btn" id="navBurstBtn" aria-label="Release love hearts and flowers" title="Hearts & Flowers">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- ======================================================================
+       4. MAIN BIRTHDAY EXPERIENCE
+       ====================================================================== -->
+  <main id="mainExperience" class="main-experience">
+
+    <!-- HERO SECTION -->
+    <section id="top" class="section-wrap hero-section">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>December 31 · A Love Letter in Light</span>
+          </span>
+
+          <p class="hero-script">Happy Birthday,</p>
+          <h2 class="hero-title">
+            My Love, <em class="gold-shimmer">Jesicca</em>
+          </h2>
+
+          <p class="hero-desc">
+            Every year ends with fireworks across the sky — yet the brightest spark I know was born on this very night. Take a slow breath, enjoy every page, and remember how deeply loved you are by your boyfriend, <strong style="color:var(--champagne);">TJ</strong>.
+          </p>
+
+          <div class="hero-meta-row">
+            <a href="#wish" class="btn-luxe">
+              <span>Begin With a Wish</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <span class="hero-date-chip">
+              <span aria-hidden="true">♥</span>
+              <span>Crafted by TJ</span>
+            </span>
+          </div>
+
+          <a href="#wish" class="scroll-cue" aria-label="Scroll down to Make a Wish">
+            <span>Scroll gently</span>
+            <span class="scroll-line"></span>
+          </a>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="arch-frame">
+            <div class="arch-frame-inner">
+              <img src="assets/photos/memory-11.jpg" alt="Jesicca glowing at a rooftop table next to a white ribbon gift bag" />
+            </div>
+            <div class="hero-badge-float" aria-label="December 31">
+              <strong>31</strong>
+              <span>DEC</span>
+            </div>
+            <div class="arch-caption-float">
+              <small>Birthday Muse</small>
+              <span>Effortless Grace &amp; Radiance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 1: MAKE A WISH
+         ================================================================== -->
+    <section id="wish" class="section-wrap">
+      <div class="section-header reveal">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Chapter I · Close Your Eyes</span>
+        </span>
+        <h2 class="section-title">
+          Make a <em class="gold-shimmer">Wish</em>
+        </h2>
+        <p class="section-subtitle">
+          Before we step into the new year together, pause for a quiet moment. Hold what your heart desires most — then blow out your candles.
+        </p>
+        <div class="ornament-divider" aria-hidden="true"><span>✦</span></div>
+      </div>
+
+      <div class="wish-shell glass-panel glass-sheen reveal">
+        <div class="wish-photo-col">
+          <div class="wish-photo-card">
+            <img src="assets/photos/memory-13.jpg" alt="Jesicca looking softly upward toward the sky" />
+            <p class="wish-photo-quote">
+              “May every quiet prayer in your heart find its way straight to you this year.”
+            </p>
+          </div>
+        </div>
+
+        <div class="wish-interactive-col">
+          <!-- Artisanal Three-Candle Birthday Cake SVG -->
+          <div class="cake-stage" id="cakeStage">
+            <div class="candle-glow-halo" aria-hidden="true"></div>
+            <svg class="cake-svg" viewBox="0 0 240 215" role="img" aria-label="Birthday cake with three glowing candles">
+              <defs>
+                <linearGradient id="plateGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#8c6230" />
+                  <stop offset="50%" stop-color="#fbe9c8" />
+                  <stop offset="100%" stop-color="#8c6230" />
+                </linearGradient>
+                <linearGradient id="tierBot" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#5d1a32" />
+                  <stop offset="32%" stop-color="#9e2f56" />
+                  <stop offset="70%" stop-color="#7c1f40" />
+                  <stop offset="100%" stop-color="#4b1328" />
+                </linearGradient>
+                <linearGradient id="tierTop" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#e5bcc4" />
+                  <stop offset="38%" stop-color="#fff4eb" />
+                  <stop offset="76%" stop-color="#edd0d4" />
+                  <stop offset="100%" stop-color="#c99ca6" />
+                </linearGradient>
+                <linearGradient id="goldBand" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#9d6d2b" />
+                  <stop offset="50%" stop-color="#fff1cf" />
+                  <stop offset="100%" stop-color="#9d6d2b" />
+                </linearGradient>
+                <radialGradient id="flameOuter" cx="50%" cy="68%" r="55%">
+                  <stop offset="0%" stop-color="#fffbe0" />
+                  <stop offset="48%" stop-color="#ffbc4d" />
+                  <stop offset="88%" stop-color="#ff6b6b" stop-opacity="0.7" />
+                  <stop offset="100%" stop-color="#ff6b6b" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="candleStick" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#c9a063" />
+                  <stop offset="45%" stop-color="#fff2d6" />
+                  <stop offset="100%" stop-color="#b48543" />
+                </linearGradient>
+              </defs>
+
+              <!-- Pedestal Plate -->
+              <ellipse cx="120" cy="196" rx="102" ry="12" fill="rgba(0,0,0,0.45)" />
+              <ellipse cx="120" cy="190" rx="96" ry="11" fill="url(#plateGrad)" />
+              <ellipse cx="120" cy="187" rx="90" ry="8.5" fill="#fff6eb" opacity="0.28" />
+
+              <!-- Bottom Velvet Tier -->
+              <rect x="38" y="132" width="164" height="56" rx="10" fill="url(#tierBot)" />
+              <rect x="38" y="178" width="164" height="6" rx="3" fill="url(#goldBand)" opacity="0.9" />
+              <ellipse cx="120" cy="132" rx="82" ry="11" fill="#b43e66" />
+              <!-- Rose-gold pearls along bottom edge -->
+              <g fill="#f7dec0" opacity="0.88">
+                <circle cx="52" cy="138" r="3" /><circle cx="68" cy="141" r="3" />
+                <circle cx="84" cy="142.5" r="3" /><circle cx="102" cy="143.5" r="3" />
+                <circle cx="120" cy="144" r="3" /><circle cx="138" cy="143.5" r="3" />
+                <circle cx="156" cy="142.5" r="3" /><circle cx="172" cy="141" r="3" />
+                <circle cx="188" cy="138" r="3" />
+              </g>
+
+              <!-- Top Cream Tier -->
+              <rect x="64" y="84" width="112" height="48" rx="9" fill="url(#tierTop)" />
+              <!-- Soft dripping frosting -->
+              <path d="M64 90 Q74 108 82 95 Q92 114 102 97 Q112 116 122 97 Q132 112 142 96 Q152 110 162 95 Q170 105 176 90 L176 84 L64 84 Z" fill="#fffaf5" opacity="0.95" />
+              <ellipse cx="120" cy="84" rx="56" ry="8.5" fill="#fffaf5" />
+              <rect x="64" y="124" width="112" height="4.5" rx="2" fill="url(#goldBand)" opacity="0.85" />
+
+              <!-- Tiny decorative gold heart on cake -->
+              <path d="M120 168 S110 161 110 155.5 c0-3 2.3-5.2 5-5.2 1.8 0 3.3 1 5 2.7 1.7-1.7 3.2-2.7 5-2.7 2.7 0 5 2.2 5 5.2 0 5.5-10 12.5-10 12.5z" fill="url(#goldBand)" opacity="0.92" />
+
+              <!-- Three Interactive Candles -->
+              <g class="candle-hit" data-candle="0" role="button" tabindex="0" aria-label="Blow out left candle">
+                <rect x="87" y="47" width="8" height="37" rx="3" fill="url(#candleStick)" />
+                <line x1="91" y1="42" x2="91" y2="48" stroke="#36161d" stroke-width="1.6" />
+                <g class="flame-group">
+                  <path d="M91 17 C98 28 99 37 91 43 C83 37 84 28 91 17Z" fill="url(#flameOuter)" />
+                  <ellipse cx="91" cy="36" rx="2.6" ry="5" fill="#fffef2" />
+                </g>
+                <circle class="smoke-puff" cx="91" cy="34" r="5" />
+              </g>
+
+              <g class="candle-hit" data-candle="1" role="button" tabindex="0" aria-label="Blow out center candle">
+                <rect x="116" y="40" width="8" height="44" rx="3" fill="url(#candleStick)" />
+                <line x1="120" y1="35" x2="120" y2="41" stroke="#36161d" stroke-width="1.6" />
+                <g class="flame-group">
+                  <path d="M120 9 C128 21 129 30 120 36 C111 30 112 21 120 9Z" fill="url(#flameOuter)" />
+                  <ellipse cx="120" cy="29" rx="2.9" ry="5.5" fill="#fffef2" />
+                </g>
+                <circle class="smoke-puff" cx="120" cy="28" r="5.5" />
+              </g>
+
+              <g class="candle-hit" data-candle="2" role="button" tabindex="0" aria-label="Blow out right candle">
+                <rect x="145" y="47" width="8" height="37" rx="3" fill="url(#candleStick)" />
+                <line x1="149" y1="42" x2="149" y2="48" stroke="#36161d" stroke-width="1.6" />
+                <g class="flame-group">
+                  <path d="M149 17 C156 28 157 37 149 43 C141 37 142 28 149 17Z" fill="url(#flameOuter)" />
+                  <ellipse cx="149" cy="36" rx="2.6" ry="5" fill="#fffef2" />
+                </g>
+                <circle class="smoke-puff" cx="149" cy="34" r="5" />
+              </g>
+            </svg>
+          </div>
+
+          <p class="wish-status" id="wishStatus">
+            Tap each flame, or blow gently into your wishes…
+          </p>
+
+          <div class="wish-controls">
+            <button type="button" class="btn-luxe" id="blowCandlesBtn">
+              <span>Blow Out the Candles</span>
+              <span aria-hidden="true">✦</span>
+            </button>
+            <button type="button" class="btn-ghost" id="micBlowBtn">
+              <span aria-hidden="true">🎙</span>
+              <span id="micBlowLabel">Blow with Mic</span>
+            </button>
+          </div>
+
+          <!-- Private Wish Paper Lantern -->
+          <div class="wish-lantern-box">
+            <label for="wishInput" style="font-size:0.76rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--champagne);">
+              Seal Your Birthday Wish in the Stars
+            </label>
+            <textarea
+              id="wishInput"
+              class="wish-textarea"
+              placeholder="Write something you're dreaming of for this new year… (kept privately on your device)"
+            ></textarea>
+            <button type="button" class="btn-ghost" id="releaseWishBtn" style="align-self:center;">
+              <span>Release Wish Lantern</span>
+              <span aria-hidden="true">↑</span>
+            </button>
+            <p class="wish-sealed-note" id="wishSealedNote">
+              <span>✦</span>
+              <span>Your wish lantern is floating in the stars. Happy Birthday, Jesicca.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 2: DEEP BIRTHDAY LETTER FROM TJ
+         ================================================================== -->
+    <section id="letter" class="section-wrap">
+      <div class="section-header reveal">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Chapter II · From My Heart</span>
+        </span>
+        <h2 class="section-title">
+          A Letter for <em class="gold-shimmer">You</em>
+        </h2>
+        <div class="ornament-divider" aria-hidden="true"><span>♥</span></div>
+      </div>
+
+      <article class="letter-folio glass-panel glass-sheen reveal">
+        <svg class="corner-floral tl" aria-hidden="true"><use href="#floral-corner" /></svg>
+        <svg class="corner-floral br" aria-hidden="true"><use href="#floral-corner" /></svg>
+
+        <div class="letter-top-rule">
+          <span>31 DECEMBER</span>
+          <span>TO: JESICCA</span>
+          <span>FROM: TJ</span>
+        </div>
+
+        <p class="letter-salutation">My love, Jesicca,</p>
+
+        <div class="letter-body">
+          <p>
+            There is something almost poetic about the fact that you were born on the very last day of the year. While everyone else counts down the final hours of December wondering what the year meant, I already have my answer sitting right beside me — it meant you. You are the finale worth celebrating and the brightest beginning of every new chapter I step into.
+          </p>
+
+          <p class="highlight-line">
+            If I could hand you one gift tonight that never fades, it would be the ability to see yourself the way I see you — soft yet fearless, playful yet effortlessly graceful, breathtaking in the quiet moments you don't even notice anyone watching.
+          </p>
+
+          <p>
+            I love the way you hide your smile behind your hand or a jacket and still light up the entire room. I love our random rides, the dusk evenings, the water beneath us on bright adventures, the purple-lit silences where neither of us needs to say a word, and the simple warmth of knowing you are mine.
+          </p>
+
+          <p>
+            Thank you for your heart, for your patience, for the laughter you bring into my ordinary days, and for letting me love you out loud. My deepest prayer for your new year is that peace finds you early, joy lingers long, every closed door opens wider than you imagined, and that your smile never forgets how deeply cherished it is.
+          </p>
+
+          <p>
+            No matter how many Decembers roll around, no matter how many fireworks light up midnight skies — I want to be right there beside you, cheering the loudest for you, holding your hand into every tomorrow, and reminding you again and again that I chose you, and I will keep choosing you.
+          </p>
+
+          <p class="highlight-line">
+            Happy Birthday, my love. You deserve the softest love, the brightest year, and every single good thing this world holds.
+          </p>
+        </div>
+
+        <div class="letter-signature-row">
+          <div class="signature-block">
+            <p class="closing">With every piece of my heart,</p>
+            <p class="sig-name gold-shimmer">TJ</p>
+            <p class="sig-role">Your Boyfriend · Forever Proud of You</p>
+          </div>
+          <div class="wax-seal" aria-label="T heart J wax seal">T ♥ J</div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 3: OUR MEMORIES (ALL 13 PHOTOS)
+         ================================================================== -->
+    <section id="memories" class="section-wrap">
+      <div class="section-header reveal">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Chapter III · Captured in Time</span>
+        </span>
+        <h2 class="section-title">
+          Our <em class="gold-shimmer">Memories</em>
+        </h2>
+        <p class="section-subtitle">
+          Every single one of these 13 frames holds a piece of your magic — tap any photo to open it up close, heart your favorites, or watch them drift by like a film reel.
+        </p>
+        <div class="ornament-divider" aria-hidden="true"><span>✦</span></div>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter memories">
+        <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All Memories (13)</button>
+        <button type="button" class="filter-pill" data-filter="us" role="tab" aria-selected="false">Us Together</button>
+        <button type="button" class="filter-pill" data-filter="her" role="tab" aria-selected="false">Her Glow</button>
+        <button type="button" class="filter-pill" data-filter="moments" role="tab" aria-selected="false">Candid Moments</button>
+      </div>
+
+      <div class="gallery-toolbar reveal">
+        <button type="button" class="btn-ghost" id="startSlideshowBtn">
+          <span aria-hidden="true">▶</span>
+          <span>Play Memory Slideshow</span>
+        </button>
+      </div>
+
+      <!-- Populated dynamically with all 13 photos from app.js -->
+      <div class="memories-grid" id="memoriesGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- ==================================================================
+         BONUS SECTION: 6 LITTLE THINGS TJ ADORES ABOUT YOU
+         ================================================================== -->
+    <section id="adore" class="section-wrap">
+      <div class="section-header reveal">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Chapter IV · Tap to Reveal</span>
+        </span>
+        <h2 class="section-title">
+          Little Things I <em class="gold-shimmer">Adore</em>
+        </h2>
+        <p class="section-subtitle">
+          Just a handful of the endless reasons why loving you is the easiest thing I've ever done. Tap each glass card to flip it.
+        </p>
+        <div class="ornament-divider" aria-hidden="true"><span>♥</span></div>
+      </div>
+
+      <div class="reasons-grid reveal" id="reasonsGrid">
+        <!-- Populated dynamically from app.js -->
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         FINALE: DECEMBER 31 MIDNIGHT TOAST & KEEPSAKE
+         ================================================================== -->
+    <section id="finale" class="section-wrap">
+      <div class="finale-card glass-panel glass-sheen reveal">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Here's to Your New Year · 31 Dec</span>
+        </span>
+
+        <p class="finale-script gold-shimmer">Happy Birthday, Jesicca</p>
+
+        <p class="finale-sub">
+          May tonight feel like champagne sparks, warm laughter, and soft flowers everywhere you turn. Whenever you miss me or just want to smile, come right back to this link — it will always be waiting for you.
+        </p>
+
+        <div class="finale-actions">
+          <button type="button" class="btn-luxe" id="fireworksBtn">
+            <span>Launch Midnight Fireworks</span>
+            <span aria-hidden="true">✦</span>
+          </button>
+          <button type="button" class="btn-ghost" id="downloadCardBtn">
+            <span aria-hidden="true">↓</span>
+            <span>Save Keepsake Card</span>
+          </button>
+          <button type="button" class="btn-ghost" id="reopenGiftBtn">
+            <span>Re-open Gift Box</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Made with endless love for <strong>Jesicca</strong> · Born 31 December</p>
+      <p style="margin-top:0.35rem;">Designed &amp; built by your boyfriend, <strong>TJ</strong> ♥</p>
+    </footer>
+  </main>
+
+  <!-- ======================================================================
+       LIGHTBOX POP-UP VIEWER
+       ====================================================================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Memory photo viewer">
+    <div class="lightbox-shell">
+      <button type="button" class="lb-close" id="lbClose" aria-label="Close photo viewer">✕</button>
+
+      <div class="lightbox-media" id="lbMediaWrap">
+        <button type="button" class="lb-arrow prev" id="lbPrev" aria-label="Previous photo">‹</button>
+        <img id="lbImg" src="" alt="" />
+        <button type="button" class="lb-arrow next" id="lbNext" aria-label="Next photo">›</button>
+      </div>
+
+      <div class="lightbox-info">
+        <div>
+          <div class="lightbox-top-meta">
+            <span id="lbCounter">01 / 13</span>
+            <span id="lbCategory">Us Together</span>
+          </div>
+          <h3 class="lightbox-title" id="lbTitle"></h3>
+          <p class="lightbox-caption" id="lbCaption"></p>
+          <p class="lightbox-note" id="lbNote"></p>
+        </div>
+
+        <div>
+          <div class="lightbox-controls">
+            <button type="button" class="btn-ghost" id="lbFavBtn">
+              <span id="lbFavIcon">♡</span>
+              <span id="lbFavText">Love This</span>
+            </button>
+            <button type="button" class="btn-ghost" id="lbSlideshowBtn">
+              <span id="lbSlideLabel">▶ Auto-Play</span>
+            </button>
+          </div>
+          <div class="lb-progress-track" aria-hidden="true">
+            <div class="lb-progress-bar" id="lbProgress"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
