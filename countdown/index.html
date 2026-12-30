@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Countdown to Midnight · For My Love, Jesicca ✨</title>
+  <meta name="description" content="Counting down every second to 12:00 AM, December 31st — something special is waiting for you, Jesicca. Made with love by TJ." />
+  <meta name="theme-color" content="#0d0512" />
+
+  <!-- Open Graph / WhatsApp / iMessage Rich Link Preview (HTTPS) -->
+  <link rel="canonical" href="https://jesicca-birthday.vercel.app/countdown" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jesicca-birthday.vercel.app/countdown" />
+  <meta property="og:site_name" content="Countdown for Jesicca · From TJ" />
+  <meta property="og:title" content="Counting Down to Midnight, My Love ✨ | 12:00 AM" />
+  <meta property="og:description" content="Your birthday surprise unlocks at 12:00 AM on December 31st — counting every second for you. Love, TJ 💗" />
+  <meta property="og:image" content="https://jesicca-birthday.vercel.app/assets/og-countdown.jpg" />
+  <meta property="og:image:secure_url" content="https://jesicca-birthday.vercel.app/assets/og-countdown.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Waiting for Midnight — December 31st countdown for Jesicca from TJ" />
+
+  <!-- Twitter / X / Telegram Preview -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Counting Down to Midnight, My Love ✨ | 12:00 AM" />
+  <meta name="twitter:description" content="Something special unlocks at 12:00 AM, December 31st — made with love by TJ." />
+  <meta name="twitter:image" content="https://jesicca-birthday.vercel.app/assets/og-countdown.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fbe8ca'/%3E%3Cstop offset='100%25' stop-color='%23cf5678'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23120615'/%3E%3Cpath d='M32 50S12 37.6 12 23.4C12 16.6 17.3 12 23.2 12c3.8 0 6.8 2 8.8 5 2-3 5-5 8.8-5C46.7 12 52 16.6 52 23.4 52 37.6 32 50 32 50z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-obsidian: #060209;
+      --rose-gold: #f0b8c5;
+      --champagne: #f5d8aa;
+      --champagne-bright: #fff2d6;
+      --ivory: #fdf6ef;
+      --ivory-soft: rgba(253, 246, 239, 0.78);
+      --ivory-muted: rgba(253, 246, 239, 0.56);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-caps: 'Cinzel', Georgia, serif;
+      --font-script: 'Great Vibes', 'Brush Script MT', cursive;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100dvh;
+      background:
+        radial-gradient(ellipse 85% 60% at 18% 10%, rgba(168, 42, 88, 0.28), transparent 62%),
+        radial-gradient(ellipse 75% 55% at 85% 22%, rgba(216, 169, 98, 0.16), transparent 60%),
+        radial-gradient(ellipse 80% 70% at 50% 96%, rgba(102, 22, 68, 0.34), transparent 65%),
+        linear-gradient(170deg, #060209 0%, #110615 50%, #07030b 100%);
+      color: var(--ivory);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Film sheen */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.8'/%3E%3C/svg%3E");
+    }
+
+    /* Aurora drifting orbs */
+    .aurora {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: 0.4;
+      will-change: transform;
+    }
+    .orb-1 {
+      width: 58vw; height: 58vw; max-width: 720px; max-height: 720px;
+      top: -18vw; left: -14vw;
+      background: radial-gradient(circle, rgba(224, 78, 122, 0.48), transparent 70%);
+      animation: drift1 24s ease-in-out infinite alternate;
+    }
+    .orb-2 {
+      width: 52vw; height: 52vw; max-width: 680px; max-height: 680px;
+      top: 18vh; right: -16vw;
+      background: radial-gradient(circle, rgba(245, 208, 148, 0.3), transparent 72%);
+      animation: drift2 28s ease-in-out infinite alternate;
+    }
+    .orb-3 {
+      width: 62vw; height: 62vw; max-width: 780px; max-height: 780px;
+      bottom: -24vw; left: 20vw;
+      background: radial-gradient(circle, rgba(164, 52, 114, 0.32), transparent 70%);
+      animation: drift3 32s ease-in-out infinite alternate;
+    }
+    @keyframes drift1 { to { transform: translate3d(7vw, 6vh, 0) scale(1.12); } }
+    @keyframes drift2 { to { transform: translate3d(-8vw, 9vh, 0) scale(0.95); } }
+    @keyframes drift3 { to { transform: translate3d(-6vw, -7vh, 0) scale(1.1); } }
+
+    #ambient-canvas, #fx-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #ambient-canvas { z-index: 1; }
+    #fx-canvas { z-index: 30; }
+
+    /* Main Centered Stage */
+    .stage {
+      position: relative;
+      z-index: 10;
+      min-height: 100dvh;
+      display: flex;
+      align-items: safe center;
+      justify-content: center;
+      padding: calc(1.3rem + env(safe-area-inset-top)) 1rem calc(1.5rem + env(safe-area-inset-bottom));
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 620px;
+      padding: clamp(2rem, 5vw, 3.1rem) clamp(1.25rem, 4.5vw, 2.8rem) clamp(1.7rem, 4vw, 2.4rem);
+      border-radius: 32px;
+      text-align: center;
+      background: linear-gradient(
+        145deg,
+        rgba(255, 242, 245, 0.11) 0%,
+        rgba(255, 224, 232, 0.04) 48%,
+        rgba(216, 169, 98, 0.06) 100%
+      );
+      backdrop-filter: blur(28px) saturate(165%);
+      -webkit-backdrop-filter: blur(28px) saturate(165%);
+      border: 1px solid rgba(255, 235, 228, 0.18);
+      box-shadow:
+        0 34px 95px -20px rgba(0, 0, 0, 0.8),
+        0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+        0 1px 0 rgba(255, 245, 236, 0.28) inset;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.05rem;
+      animation: floatIn 1.1s var(--ease-silk) both;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(
+        145deg,
+        rgba(255, 240, 224, 0.44) 0%,
+        rgba(240, 184, 197, 0.14) 36%,
+        transparent 62%,
+        rgba(216, 169, 98, 0.28) 100%
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    @keyframes floatIn {
+      from { opacity: 0; transform: translateY(28px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .monogram {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.4rem 1.05rem;
+      border-radius: 999px;
+      font-family: var(--font-caps);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      color: var(--champagne);
+      background: rgba(245, 216, 170, 0.08);
+      border: 1px solid rgba(245, 216, 170, 0.26);
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--rose-gold);
+      box-shadow: 0 0 12px var(--rose-gold);
+      animation: pulseDot 2.2s ease-in-out infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.45); opacity: 0.45; }
+    }
+
+    /* Subtle Arched Portrait Teaser */
+    .portrait-ring {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      padding: 4px;
+      border-radius: 50%;
+      background: conic-gradient(from 30deg, #fbe8ca, #e899b1, #d8a962, #fff1d8, #c85c7e, #fbe8ca);
+      box-shadow: 0 0 42px rgba(240, 184, 197, 0.34), 0 14px 32px rgba(0, 0, 0, 0.6);
+      margin-top: 0.15rem;
+    }
+    .portrait-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #140618;
+    }
+    .portrait-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+      display: block;
+    }
+
+    .gold-shimmer {
+      background: linear-gradient(110deg, #f6dec0 0%, #fff4e4 24%, #e9b288 45%, #ffdbe6 65%, #f6dec0 84%, #d6a360 100%);
+      background-size: 240% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmer 6.5s ease-in-out infinite;
+    }
+    @keyframes shimmer {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .script-head {
+      font-family: var(--font-script);
+      font-size: clamp(2.4rem, 8.2vw, 3.6rem);
+      font-weight: 400;
+      line-height: 1.15;
+      padding: 0.04em 0.32em;
+      margin-bottom: -0.35rem;
+    }
+
+    .title {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4.4vw, 2.05rem);
+      font-weight: 500;
+      line-height: 1.18;
+      color: var(--ivory);
+    }
+    .title em {
+      font-style: italic;
+      color: var(--rose-gold);
+    }
+
+    /* Giant Glassmorphic Countdown Digits */
+    .clock-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(0.55rem, 2.5vw, 1.05rem);
+      width: 100%;
+      max-width: 470px;
+      margin: 0.45rem 0 0.25rem;
+    }
+    .clock-grid.has-days {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      max-width: 530px;
+    }
+
+    .tile {
+      position: relative;
+      padding: clamp(0.9rem, 3vw, 1.35rem) 0.4rem clamp(0.75rem, 2.4vw, 1.05rem);
+      border-radius: 22px;
+      background: linear-gradient(160deg, rgba(255, 240, 232, 0.1), rgba(14, 5, 18, 0.56));
+      border: 1px solid rgba(245, 216, 170, 0.28);
+      box-shadow:
+        0 18px 40px -14px rgba(0, 0, 0, 0.72),
+        inset 0 1px 0 rgba(255, 248, 238, 0.22);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.28rem;
+    }
+
+    .digit {
+      font-family: var(--font-caps);
+      font-size: clamp(2.15rem, 8.2vw, 3.65rem);
+      font-weight: 500;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.04em;
+      color: var(--champagne-bright);
+      text-shadow: 0 0 28px rgba(245, 216, 170, 0.28);
+      transition: transform 0.25s var(--ease-spring);
+    }
+    .digit.tick {
+      transform: scale(1.06);
+    }
+
+    .unit {
+      font-family: var(--font-caps);
+      font-size: clamp(0.58rem, 1.8vw, 0.68rem);
+      letter-spacing: 0.22em;
+      color: var(--rose-gold);
+      opacity: 0.88;
+      text-transform: uppercase;
+    }
+
+    /* Progress bar toward midnight */
+    .progress-wrap {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      border-radius: 99px;
+      background: rgba(255, 236, 228, 0.12);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #e899b1, #fbe8ca, #e6b475);
+      box-shadow: 0 0 14px rgba(245, 216, 170, 0.55);
+      transition: width 1s linear;
+    }
+    .progress-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      color: var(--ivory-muted);
+    }
+
+    /* Sealed mini gift badge */
+    .sealed-gift {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.56rem 1.15rem;
+      border-radius: 999px;
+      background: rgba(18, 6, 22, 0.62);
+      border: 1px solid rgba(245, 216, 170, 0.24);
+      font-size: 0.8rem;
+      color: var(--champagne);
+      letter-spacing: 0.03em;
+    }
+
+    .whisper {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(1.14rem, 3.2vw, 1.35rem);
+      line-height: 1.48;
+      color: var(--ivory-soft);
+      max-width: 40ch;
+      min-height: 3.1em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.6s ease;
+    }
+    .whisper.fade { opacity: 0; }
+
+    /* Unlocked Midnight State */
+    .unlock-panel {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.95rem;
+      margin-top: 0.2rem;
+      animation: popUp 0.9s var(--ease-spring) both;
+    }
+    .unlock-panel.visible { display: flex; }
+
+    @keyframes popUp {
+      from { opacity: 0; transform: translateY(20px) scale(0.92); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .btn-luxe {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 1rem 2.2rem;
+      border-radius: 999px;
+      border: none;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: #1f0a12;
+      background: linear-gradient(125deg, #fbe8ca 0%, #f1c0b9 52%, #e6b475 100%);
+      box-shadow:
+        0 14px 38px -8px rgba(240, 184, 197, 0.58),
+        0 0 0 1px rgba(255, 250, 240, 0.65) inset;
+      transition: transform 0.32s var(--ease-spring), box-shadow 0.32s ease;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+    .btn-luxe:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 20px 46px -8px rgba(240, 184, 197, 0.72), 0 0 26px rgba(245, 216, 170, 0.35);
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-top: 0.15rem;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.56rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 232, 224, 0.22);
+      background: rgba(255, 238, 240, 0.06);
+      color: var(--ivory-soft);
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .pill-btn:hover {
+      border-color: rgba(245, 216, 170, 0.5);
+      color: var(--champagne-bright);
+      background: rgba(245, 216, 170, 0.12);
+    }
+
+    .credit {
+      margin-top: 0.35rem;
+      font-size: 0.78rem;
+      color: var(--ivory-muted);
+      letter-spacing: 0.03em;
+    }
+    .credit strong {
+      color: var(--champagne);
+      font-weight: 600;
+    }
+
+    .tap-hint {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(245, 216, 170, 0.5);
+      margin-top: -0.25rem;
+    }
+
+    @media (max-width: 420px) {
+      .card { border-radius: 26px; gap: 0.85rem; }
+      .tile { border-radius: 17px; }
+      .portrait-ring { width: 96px; height: 96px; }
+      .btn-luxe { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="aurora" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <main class="stage">
+    <section class="card" aria-label="Countdown to Jesicca's birthday at midnight">
+      <div class="monogram">
+        <span class="dot" aria-hidden="true"></span>
+        <span>31 DECEMBER · 12:00 AM · T <span style="color:var(--rose-gold)">♥</span> J</span>
+      </div>
+
+      <div class="portrait-ring">
+        <div class="portrait-inner">
+          <img src="../assets/photos/memory-13.jpg" alt="Jesicca looking peacefully upward" />
+        </div>
+      </div>
+
+      <h1 class="script-head gold-shimmer" id="headline">Waiting for Midnight,</h1>
+      <p class="title" id="subhead">My Love, <em>Jesicca</em></p>
+
+      <!-- Live Countdown Clock -->
+      <div class="clock-grid" id="clockGrid" aria-live="polite" aria-label="Time left until 12 AM December 31">
+        <div class="tile" id="daysTile" style="display:none;">
+          <span class="digit" id="daysVal">00</span>
+          <span class="unit">Days</span>
+        </div>
+        <div class="tile">
+          <span class="digit" id="hoursVal">00</span>
+          <span class="unit">Hours</span>
+        </div>
+        <div class="tile">
+          <span class="digit" id="minsVal">00</span>
+          <span class="unit">Minutes</span>
+        </div>
+        <div class="tile">
+          <span class="digit" id="secsVal">00</span>
+          <span class="unit">Seconds</span>
+        </div>
+      </div>
+
+      <div class="progress-wrap" id="progressWrap">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p class="progress-label" id="progressLabel">The ribbon unties at 12:00 AM sharp…</p>
+      </div>
+
+      <div class="sealed-gift" id="sealedBadge">
+        <span aria-hidden="true">🎁</span>
+        <span>Your gift box is wrapped &amp; waiting</span>
+      </div>
+
+      <p class="whisper" id="whisperText">
+        “Every second closer to 12:00 AM feels like waiting for fireworks to start.”
+      </p>
+
+      <!-- Appears at exactly 12:00 AM -->
+      <div class="unlock-panel" id="unlockPanel">
+        <a href="../" class="btn-luxe">
+          <span>Unwrap Your Birthday Gift</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <p style="font-size:0.8rem; color:var(--champagne);">
+          Tap above to open your gift box, hearts, flowers &amp; memories ✨
+        </p>
+      </div>
+
+      <div class="controls-row">
+        <button type="button" class="pill-btn" id="sparkBtn">
+          <span aria-hidden="true">♥</span>
+          <span>Send Hearts &amp; Flowers</span>
+        </button>
+        <button type="button" class="pill-btn" id="chimeBtn">
+          <span aria-hidden="true">♪</span>
+          <span id="chimeLabel">Soft Music Box</span>
+        </button>
+      </div>
+
+      <p class="tap-hint">Tap anywhere for stardust &amp; hearts</p>
+
+      <p class="credit">
+        Counting down every second for you — your boyfriend, <strong>TJ</strong> ♥
+      </p>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const params = new URLSearchParams(window.location.search);
+      const previewMidnight = params.get('preview') === 'midnight';
+
+      // Target: 12:00 AM on December 31, 2026 (user's local clock / EAT)
+      function getTarget() {
+        const now = new Date();
+        // If previewing or already Dec 31, mark unlocked!
+        if (previewMidnight || (now.getMonth() === 11 && now.getDate() === 31)) {
+          return { target: now, unlocked: true };
+        }
+        let year = now.getFullYear();
+        const t = new Date(year, 11, 31, 0, 0, 0, 0);
+        if (now > t) {
+          t.setFullYear(year + 1);
+        }
+        return { target: t, unlocked: false };
+      }
+
+      const daysTile = document.getElementById('daysTile');
+      const clockGrid = document.getElementById('clockGrid');
+      const daysVal = document.getElementById('daysVal');
+      const hoursVal = document.getElementById('hoursVal');
+      const minsVal = document.getElementById('minsVal');
+      const secsVal = document.getElementById('secsVal');
+      const progressFill = document.getElementById('progressFill');
+      const progressLabel = document.getElementById('progressLabel');
+      const progressWrap = document.getElementById('progressWrap');
+      const sealedBadge = document.getElementById('sealedBadge');
+      const headline = document.getElementById('headline');
+      const subhead = document.getElementById('subhead');
+      const whisperText = document.getElementById('whisperText');
+      const unlockPanel = document.getElementById('unlockPanel');
+      const sparkBtn = document.getElementById('sparkBtn');
+      const chimeBtn = document.getElementById('chimeBtn');
+      const chimeLabel = document.getElementById('chimeLabel');
+
+      // Rotating sweet whispers while she waits
+      const WHISPERS = [
+        '“Every second closer to 12:00 AM feels like waiting for fireworks to start.”',
+        '“Stay right here — I wrapped a little universe just for you.”',
+        '“Don’t peek early, my love… midnight is going to feel magical.”',
+        '“December 31st is only special because the world got you.”',
+        '“Counting down every heartbeat until I can say Happy Birthday properly.”',
+        '“Put on a smile — TJ spent extra love making tonight unforgettable.”'
+      ];
+      let whisperIdx = 0;
+      setInterval(() => {
+        if (didUnlock) return;
+        whisperText.classList.add('fade');
+        setTimeout(() => {
+          whisperIdx = (whisperIdx + 1) % WHISPERS.length;
+          whisperText.textContent = WHISPERS[whisperIdx];
+          whisperText.classList.remove('fade');
+        }, 620);
+      }, 6200);
+
+      // High-DPI Ambient Canvas (Stardust, Bokeh & Rose Petals)
+      const amb = document.getElementById('ambient-canvas');
+      const actx = amb.getContext('2d');
+      let aw = 0, ah = 0;
+
+      const fx = document.getElementById('fx-canvas');
+      const fctx = fx.getContext('2d');
+      let fw = 0, fh = 0;
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 3);
+        aw = fw = window.innerWidth;
+        ah = fh = window.innerHeight;
+        amb.width = fx.width = Math.round(aw * dpr);
+        amb.height = fx.height = Math.round(ah * dpr);
+        actx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        fctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize, { passive: true });
+
+      const stars = Array.from({ length: 100 }, () => ({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        r: Math.random() * 1.4 + 0.3,
+        p: Math.random() * Math.PI * 2,
+        s: Math.random() * 0.02 + 0.008,
+        vy: Math.random() * 0.14 + 0.04,
+        c: Math.random() < 0.55 ? '255,232,198' : '255,198,218'
+      }));
+
+      const petals = Array.from({ length: 14 }, (_, i) => ({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        sz: Math.random() * 7 + 6,
+        vy: Math.random() * 0.4 + 0.2,
+        ph: Math.random() * 6,
+        rot: Math.random() * 6,
+        vr: (Math.random() - 0.5) * 0.015,
+        c: i % 2 === 0 ? '#e88ea8' : '#f4cad2',
+        a: Math.random() * 0.28 + 0.12
+      }));
+
+      function drawAmbient() {
+        actx.clearRect(0, 0, aw, ah);
+        for (const s of stars) {
+          s.p += s.s;
+          s.y -= s.vy;
+          if (s.y < -4) { s.y = ah + 4; s.x = Math.random() * aw; }
+          const tw = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(s.p));
+          actx.fillStyle = `rgba(${s.c},${tw * 0.8})`;
+          actx.beginPath();
+          actx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          actx.fill();
+        }
+        for (const p of petals) {
+          p.y += p.vy;
+          p.ph += 0.015;
+          p.x += Math.sin(p.ph) * 0.45;
+          p.rot += p.vr;
+          if (p.y > ah + 16) { p.y = -16; p.x = Math.random() * aw; }
+          actx.save();
+          actx.translate(p.x, p.y);
+          actx.rotate(p.rot);
+          actx.globalAlpha = p.a;
+          actx.fillStyle = p.c;
+          actx.beginPath();
+          actx.moveTo(0, -p.sz * 0.9);
+          actx.bezierCurveTo(p.sz * 0.85, -p.sz * 0.5, p.sz * 0.9, p.sz * 0.6, 0, p.sz * 0.95);
+          actx.bezierCurveTo(-p.sz * 0.9, p.sz * 0.6, -p.sz * 0.85, -p.sz * 0.5, 0, -p.sz * 0.9);
+          actx.fill();
+          actx.restore();
+        }
+        requestAnimationFrame(drawAmbient);
+      }
+      drawAmbient();
+
+      // FX Burst Particles (Hearts, Flowers, Sparks)
+      const particles = [];
+      const HEARTS = ['#ff6b98', '#f0a6be', '#e23d6f', '#ffd2df', '#f5c799'];
+      const FLOWERS = [
+        { outer: '#ff8fb1', inner: '#ffdce8', center: '#ffe29a' },
+        { outer: '#f7d5b0', inner: '#fff3e2', center: '#e09a54' },
+        { outer: '#e0537d', inner: '#ffb4cb', center: '#fff0c4' }
+      ];
+
+      function burst(x, y, scale = 1) {
+        for (let i = 0; i < Math.round(14 * scale); i++) {
+          const ang = -Math.PI / 2 + (Math.random() - 0.5) * 2.1;
+          const spd = Math.random() * 8 + 3;
+          particles.push({
+            t: 'heart', x, y,
+            vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd - 1.5,
+            g: 0.1, d: 0.985, sz: Math.random() * 12 + 8,
+            rot: (Math.random() - 0.5) * 0.4, vr: (Math.random() - 0.5) * 0.04,
+            sw: Math.random() * 6, c: HEARTS[i % HEARTS.length],
+            life: 0, max: 130 + Math.random() * 60
+          });
+        }
+        for (let i = 0; i < Math.round(10 * scale); i++) {
+          const ang = -Math.PI / 2 + (Math.random() - 0.5) * 2.3;
+          const spd = Math.random() * 7 + 2.5;
+          particles.push({
+            t: 'flower', x, y,
+            vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd - 1,
+            g: 0.08, d: 0.986, sz: Math.random() * 13 + 9,
+            rot: Math.random() * 6, vr: (Math.random() - 0.5) * 0.05,
+            pal: FLOWERS[i % FLOWERS.length], life: 0, max: 150 + Math.random() * 70
+          });
+        }
+        for (let i = 0; i < Math.round(28 * scale); i++) {
+          const ang = Math.random() * Math.PI * 2;
+          const spd = Math.random() * 8 + 1.5;
+          particles.push({
+            t: 'spark', x, y,
+            vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd,
+            g: 0.06, d: 0.96, sz: Math.random() * 2.6 + 1,
+            c: i % 2 === 0 ? '#fff2cf' : '#ffb9cf', life: 0, max: 65 + Math.random() * 35
+          });
+        }
+      }
+
+      function drawFx() {
+        fctx.clearRect(0, 0, fw, fh);
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.life++;
+          if (p.life >= p.max) { particles.splice(i, 1); continue; }
+          const k = p.life / p.max;
+          fctx.save();
+          fctx.globalAlpha = k < 0.72 ? 1 : Math.max(0, (1 - k) / 0.28);
+          p.vx *= p.d; p.vy = p.vy * p.d + p.g;
+          if (p.t === 'heart') { p.sw += 0.06; p.x += p.vx + Math.sin(p.sw) * 0.4; } else { p.x += p.vx; }
+          p.y += p.vy;
+          fctx.translate(p.x, p.y);
+          fctx.rotate(p.rot || 0);
+          p.rot = (p.rot || 0) + (p.vr || 0);
+          if (p.t === 'heart') {
+            const s = p.sz;
+            fctx.beginPath();
+            fctx.moveTo(0, s * 0.42);
+            fctx.bezierCurveTo(s * 0.9, -s * 0.2, s * 1.15, -s * 0.95, 0, -s * 0.42);
+            fctx.bezierCurveTo(-s * 1.15, -s * 0.95, -s * 0.9, -s * 0.2, 0, s * 0.42);
+            fctx.fillStyle = p.c;
+            fctx.shadowColor = p.c;
+            fctx.shadowBlur = 12;
+            fctx.fill();
+            fctx.shadowBlur = 0;
+          } else if (p.t === 'flower') {
+            for (let j = 0; j < 5; j++) {
+              fctx.save();
+              fctx.rotate((Math.PI * 2 * j) / 5);
+              fctx.fillStyle = j % 2 === 0 ? p.pal.outer : p.pal.inner;
+              fctx.beginPath();
+              fctx.ellipse(0, -p.sz * 0.42, p.sz * 0.28, p.sz * 0.46, 0, 0, Math.PI * 2);
+              fctx.fill();
+              fctx.restore();
+            }
+            fctx.fillStyle = p.pal.center;
+            fctx.beginPath();
+            fctx.arc(0, 0, p.sz * 0.2, 0, Math.PI * 2);
+            fctx.fill();
+          } else {
+            fctx.fillStyle = p.c;
+            fctx.shadowColor = p.c;
+            fctx.shadowBlur = 10;
+            fctx.beginPath();
+            fctx.arc(0, 0, p.sz, 0, Math.PI * 2);
+            fctx.fill();
+            fctx.shadowBlur = 0;
+          }
+          fctx.restore();
+        }
+        requestAnimationFrame(drawFx);
+      }
+      drawFx();
+
+      // Tap anywhere for stardust & hearts
+      document.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('button, a')) return;
+        burst(e.clientX, e.clientY, 0.55);
+      });
+      sparkBtn.addEventListener('click', () => burst(fw / 2, fh * 0.5, 1.15));
+
+      // Gentle Music Box Chime Loop (optional toggle)
+      let audioCtx = null, chimeOn = false, chimeTimer = null, step = 0;
+      const CHIME_SEQ = [349.23, 440, 523.25, 659.25, 587.33, 523.25, 440, 392];
+      function playChime(freq, gainPeak = 0.04) {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (!audioCtx) return;
+        if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
+        const now = audioCtx.currentTime;
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.type = 'sine';
+        o.frequency.setValueAtTime(freq, now);
+        g.gain.setValueAtTime(0.0001, now);
+        g.gain.exponentialRampToValueAtTime(gainPeak, now + 0.03);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
+        o.connect(g); g.connect(audioCtx.destination);
+        o.start(now); o.stop(now + 1.6);
+      }
+      function tickChime() {
+        if (!chimeOn) return;
+        playChime(CHIME_SEQ[step % CHIME_SEQ.length]);
+        step++;
+        chimeTimer = setTimeout(tickChime, 850);
+      }
+      chimeBtn.addEventListener('click', () => {
+        chimeOn = !chimeOn;
+        chimeLabel.textContent = chimeOn ? 'Pause Music' : 'Soft Music Box';
+        if (chimeOn) tickChime();
+        else clearTimeout(chimeTimer);
+      });
+
+      // Countdown Engine & Midnight Celebration Reveal
+      let didUnlock = false;
+      let prevSec = '';
+
+      function triggerMidnight() {
+        if (didUnlock) return;
+        didUnlock = true;
+        daysVal.textContent = hoursVal.textContent = minsVal.textContent = secsVal.textContent = '00';
+        headline.textContent = 'Happy Birthday,';
+        subhead.innerHTML = 'My Love, <em>Jesicca</em> — It’s Midnight!';
+        whisperText.textContent = '“The wait is over, my love. Your birthday gift is finally unlocked.”';
+        sealedBadge.innerHTML = '<span aria-hidden="true">✨</span><span>Unlocked · December 31 is here!</span>';
+        progressWrap.style.display = 'none';
+        unlockPanel.classList.add('visible');
+
+        // Grand fireworks & flowers burst
+        burst(fw / 2, fh * 0.45, 1.8);
+        setTimeout(() => burst(fw * 0.24, fh * 0.28, 1.15), 420);
+        setTimeout(() => burst(fw * 0.76, fh * 0.28, 1.15), 820);
+        setTimeout(() => burst(fw / 2, fh * 0.36, 1.25), 1400);
+        if (chimeOn) {
+          playChime(523.25, 0.055);
+          setTimeout(() => playChime(659.25, 0.055), 180);
+          setTimeout(() => playChime(783.99, 0.06), 360);
+        }
+      }
+
+      const initial = getTarget();
+      const dayStart = new Date(initial.target.getTime() - 24 * 3600 * 1000);
+
+      function updateClock() {
+        const now = new Date();
+        const state = getTarget();
+        if (state.unlocked || now >= state.target) {
+          triggerMidnight();
+          return;
+        }
+        const diff = Math.max(0, state.target - now);
+        const days = Math.floor(diff / 86400000);
+        const hrs = Math.floor((diff % 86400000) / 3600000);
+        const mins = Math.floor((diff % 3600000) / 60000);
+        const secs = Math.floor((diff % 60000) / 1000);
+
+        if (days > 0) {
+          daysTile.style.display = 'flex';
+          clockGrid.classList.add('has-days');
+          daysVal.textContent = String(days).padStart(2, '0');
+        } else {
+          daysTile.style.display = 'none';
+          clockGrid.classList.remove('has-days');
+        }
+
+        hoursVal.textContent = String(hrs).padStart(2, '0');
+        minsVal.textContent = String(mins).padStart(2, '0');
+        const secStr = String(secs).padStart(2, '0');
+        secsVal.textContent = secStr;
+
+        if (secStr !== prevSec) {
+          prevSec = secStr;
+          secsVal.classList.add('tick');
+          setTimeout(() => secsVal.classList.remove('tick'), 180);
+        }
+
+        // Fill bar over final 24 hours
+        const pct = Math.min(100, Math.max(2, ((now - dayStart) / (24 * 3600 * 1000)) * 100));
+        progressFill.style.width = `${pct.toFixed(1)}%`;
+        progressLabel.textContent = `${pct.toFixed(0)}% of the way to midnight · 12:00 AM`;
+      }
+
+      updateClock();
+      setInterval(updateClock, 250);
+    })();
+  </script>
+</body>
+</html>
